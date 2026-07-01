@@ -1,0 +1,101 @@
+canonical_identifier: bkk:krp/KR6o0004/v1
+canonical_location: https://kanripo.org/bkk/KR6o0004/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 迴諍論
+  identifiers:
+    alt_id:
+    - T32n1631
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1631.xml
+    old_id: T32n1631
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 宮
+  label: 宮
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit6
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit5
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0004_000.yaml, hash: 'sha256:bc8c4b19df4292b0b6c1205ad8ede68f994413a74960538851c5a064fdca4743'}
+  - {seq: 1, filename: KR6o0004_001.yaml, hash: 'sha256:0e7be8b30ebd902f0bd4df0d69d6c12dc52309f8abb473570908b882ea44d88a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6o0004_000.markers.yaml, hash: 'sha256:6c38be342ed17a063d471e572fa103f690d066e1d3c34c851b589879fb4808c3'}
+  - {seq: 1, role: markers, filename: assets/KR6o0004_001.markers.yaml, hash: 'sha256:625dc7f0b4f496c1fd21aad891da8a4a415cda6b566648e25b33a5980d0c75dd'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6o0004_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序迴諍論翻譯之記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0004_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11184
+  label: 迴諍論偈初分第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0004_T_001-mulu-1
+    span:
+    - body
+    - 443
+    - 443
+  label: 2 偈上分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0004_T_001-mulu-2
+    span:
+    - body
+    - 1471
+    - 1471
+  label: 3 釋初分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0004_T_001-mulu-3
+    span:
+    - body
+    - 4708
+    - 4708
+  label: 4 釋上分
+  type: mulu
+  level: 1
+hash: sha256:3c45f4eed2f8d0df2b614d353198e862018105caaca196329704111989d29c66
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

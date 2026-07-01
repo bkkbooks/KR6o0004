@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR6o0004/T/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR6o0004_T_000-0013b08, ed: T, 'n': 0013b08}
+  - {type: line-break, offset: 0, content: '', id: KR6o0004_T_000-0013b09, ed: T, 'n': 0013b09}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6o0004_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6o0004_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6o0004_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6o0004_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '6', id: KR6o0004_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '3', id: KR6o0004_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '1', id: KR6o0004_T_000-bkkpn7}
+  - {type: line-break, offset: 0, content: '', id: KR6o0004_T_000-0013b10, ed: T, 'n': 0013b10}
+  - {type: variant, offset: 7, length: 1, content: 記, 宋: 記一, 元: 記一, 宮: 記一}
+  - {type: line-break, offset: 8, content: '', id: KR6o0004_T_000-0013b11, ed: T, 'n': 0013b11}
+  - {type: line-break, offset: 8, content: '', id: KR6o0004_T_000-0013b12, ed: T, 'n': 0013b12}
+  - {type: xml-element, offset: 8, content: '', id: pT32p0013b1201, name: p, role: open, attrs: {'xml:id': pT32p0013b1201}}
+  - {type: punctuation, offset: 12, content: ，, id: KR6o0004_T_000-bkkpn8}
+  - {type: punctuation, offset: 20, content: ，, id: KR6o0004_T_000-bkkpn9}
+  - {type: line-break, offset: 25, content: '', id: KR6o0004_T_000-0013b13, ed: T, 'n': 0013b13}
+  - {type: punctuation, offset: 28, content: ，, id: KR6o0004_T_000-bkkpn10}
+  - {type: punctuation, offset: 36, content: 。, id: KR6o0004_T_000-bkkpn11}
+  - {type: line-break, offset: 42, content: '', id: KR6o0004_T_000-0013b14, ed: T, 'n': 0013b14}
+  - {type: punctuation, offset: 44, content: ，, id: KR6o0004_T_000-bkkpn12}
+  - {type: punctuation, offset: 52, content: ，, id: KR6o0004_T_000-bkkpn13}
+  - {type: line-break, offset: 59, content: '', id: KR6o0004_T_000-0013b15, ed: T, 'n': 0013b15}
+  - {type: punctuation, offset: 60, content: ，, id: KR6o0004_T_000-bkkpn14}
+  - {type: punctuation, offset: 76, content: ，, id: KR6o0004_T_000-bkkpn15}
+  - {type: line-break, offset: 76, content: '', id: KR6o0004_T_000-0013b16, ed: T, 'n': 0013b16}
+  - {type: punctuation, offset: 88, content: ，, id: KR6o0004_T_000-bkkpn16}
+  - {type: line-break, offset: 93, content: '', id: KR6o0004_T_000-0013b17, ed: T, 'n': 0013b17}
+  - {type: punctuation, offset: 96, content: 。, id: KR6o0004_T_000-bkkpn17}
+  - {type: punctuation, offset: 104, content: ，, id: KR6o0004_T_000-bkkpn18}
+  - {type: line-break, offset: 110, content: '', id: KR6o0004_T_000-0013b18, ed: T, 'n': 0013b18}
+  - {type: punctuation, offset: 116, content: ，, id: KR6o0004_T_000-bkkpn19}
+  - {type: variant, offset: 124, length: 1, content: 受, 宋: '', 元: '', 明: '', 宮: ''}
+  - {type: punctuation, offset: 125, content: ，, id: KR6o0004_T_000-bkkpn20}
+  - {type: line-break, offset: 127, content: '', id: KR6o0004_T_000-0013b19, ed: T, 'n': 0013b19}
+  - {type: line-break, offset: 145, content: '', id: KR6o0004_T_000-0013b20, ed: T, 'n': 0013b20}
+  - {type: punctuation, offset: 149, content: 。, id: KR6o0004_T_000-bkkpn21}
+  - {type: variant, offset: 149, length: 1, content: 且, 宋: 具, 元: 具, 明: 具, 宮: 具}
+  - {type: variant, offset: 154, length: 1, content: 章, 宋: 彰, 元: 彰, 明: 彰, 宮: 彰}
+  - {type: punctuation, offset: 157, content: ，, id: KR6o0004_T_000-bkkpn22}
+  - {type: line-break, offset: 161, content: '', id: KR6o0004_T_000-0013b21, ed: T, 'n': 0013b21}
+  - {type: variant, offset: 169, length: 1, content: 矣, 元: ''}
+  - {type: punctuation, offset: 170, content: 。, id: KR6o0004_T_000-bkkpn23}
+  - {type: xml-element, offset: 170, content: '', id: pT32p0013b1201_end, name: p, role: close, attrs: {'xml:id': pT32p0013b1201}}
+  - {type: line-break, offset: 170, content: '', id: KR6o0004_T_000-0013b22, ed: T, 'n': 0013b22}
+  - {type: line-break, offset: 170, content: '', id: KR6o0004_T_000-0013b23, ed: T, 'n': 0013b23}
+  body: []
+  back: []
+hash: sha256:b37fa2ee4ca1a19865ae6f47db651313a455932047c18387ef2cbf03fef36c95
