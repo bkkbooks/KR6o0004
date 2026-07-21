@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6o0004/t/v1/juan/0
 seq: 0
-front:
+body:
   text: 序回諍論翻譯之記回諍論者龍樹菩薩之所作也數舒盧迦三十二字此論正本凡有六百大魏都鄴興和三年歲次大梁建辰之月朔次癸酉辛卯之日烏萇國人剎利王種三藏法師毗目智仙共天竺國婆羅門人瞿曇流支在鄴城內金華寺譯時日所費二十餘功大數凡有一萬一千九十八字對譯沙門曇林之筆受驃騎大將軍開府儀同三司御史中尉勃海高仲密啓請供養且記時事以章以聞令樂法者若見若聞同崇翻譯矣
   hash: sha256:7b06623da1a9eadbe9ca746bbfbdf8b56b8795adefda34182d0ef4062fa81fcb
   markers:
   - {type: 序, offset: 0, content: 序迴諍論翻譯之記, id: KR6o0004_T_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 迴諍論
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T32/T32n1631.xml
     old_id: T32n1631
-hash: sha256:bc8c4b19df4292b0b6c1205ad8ede68f994413a74960538851c5a064fdca4743
+hash: sha256:dc1fbe950019f86c2ae0e1d3b2d93805108d79c2b6216a43f4dae84f9fec010a
